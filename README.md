@@ -37,7 +37,7 @@ A mandate is the unit of work: a client, a project, a case.
 
 ## Try it on your own machine
 
-Northmeadow is in alpha. The first downloads will appear under [Releases](https://github.com/bavarian-studio/northmeadow/releases).
+Northmeadow is in alpha. Download the current pre-release under [Releases](https://github.com/bavarian-studio/northmeadow/releases).
 Visit [northmeadow.ai](https://northmeadow.ai) for the product overview and to request the alpha.
 
 The **Family Version is coming soon**: a shared, protected place for the family's knowledge.
