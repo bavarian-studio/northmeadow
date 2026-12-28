@@ -31,14 +31,23 @@ A mandate is the unit of work: a client, a project, a case.
 
 - **Brain.** One state of knowledge per mandate that every agent reads and writes. New knowledge reaches everyone it concerns.
 - **Confidential.** Each mandate is sealed. The keys stay with the people and agents entitled to them; we cannot read your notes.
-- **Checkable.** Every access to Northmeadow is in the Record, a hash chain your company checks itself with the open-source verifier.
+- **Checkable.** Every access to Northmeadow is in the audit, a hash chain your company checks itself with the open-source verifier.
 
 **The original wins.** People and agents work in the same original notes, rather than a pre-extracted summary. [Read the MemoryTax study](https://arxiv.org/html/2610.29823).
 
 ## Try it on your own machine
 
-Northmeadow is in alpha. Download the current pre-release under [Releases](https://github.com/bavarian-studio/northmeadow/releases).
-Visit [northmeadow.ai](https://northmeadow.ai) for the product overview and to request the alpha.
+**Current version: 0.3.5**, released on 28 December 2026. New: your AI can help you install Northmeadow. [What changed](https://github.com/bavarian-studio/northmeadow/releases/tag/v0.3.5)
+
+**[Install with your AI](https://northmeadow.ai/setup)**: copy the prompt from that page into Claude Code, Codex or another AI, and it guides you step by step.
+
+Or type this line in a terminal (Linux, macOS, or WSL2 on Windows):
+
+```
+curl -fsSL https://northmeadow.ai/install | bash
+```
+
+Northmeadow is in alpha: unfinished test software, on a computer that only you use. Questions? See the [Help](https://northmeadow.ai/help/).
 
 The **Family Version is coming soon**: a shared, protected place for the family's knowledge.
 
@@ -56,7 +65,7 @@ The release notes give the exact commands. Questions and ideas: [Discussions](ht
 
 ## Getting the next version
 
-When a newer alpha comes out, you install it the same way as this one, and it keeps what is already here: your notes, your mandates, your PINs and your printed recovery key keep working. If a future version ever cannot take over something from this one, its release notes will say so before you install it, and will tell you how to save a readable copy of your notes first (open the mandate and choose "Save a readable copy of everything"). Do not delete the folder `.northmeadow-alpha` in your home folder: that is where Northmeadow keeps your sealed notes and keys.
+When a newer alpha comes out, you install it the same way as this one, and it keeps what is already here: your notes, your mandates, your PINs and your printed recovery key keep working. If a future version ever cannot take over something from this one, its release notes will say so before you install it, and will tell you how to save a readable copy of your notes first (in Settings, choose "Save a readable copy of everything"). Do not delete the folder `.northmeadow-alpha` in your home folder: that is where Northmeadow keeps your sealed notes and keys.
 
 ## Help shape it
 
