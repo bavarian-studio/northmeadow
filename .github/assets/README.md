@@ -6,10 +6,10 @@ The mark is Northmeadow's supplied artwork, also used by the website's
 The README banners use the website's identity, not another product's layout:
 
 - Ink `#120F1B` and paper `#FBF8F1`.
-- Aura accent text: light `#3D6A07`, dark `#B4EF4E`.
-- Chancery accent `#8A6D2A` for the hosting badge.
+- Brass accent: mark `#8A6D2A` and text `#765C22` on paper, `#C6A25B` on ink.
+- Badges: brass `#C6A25B` (status) and `#8A6D2A` (website, hosting).
 - Bricolage Grotesque, weight 700, for the wordmark.
-- Instrument Serif italic for the tagline.
+- Instrument Serif italic for the core sentence.
 - Fragment Mono for the small website kicker.
 
 Source: `bavarian-studio/northmeadow-site` at

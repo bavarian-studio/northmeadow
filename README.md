@@ -3,7 +3,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset=".github/assets/northmeadow-banner-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset=".github/assets/northmeadow-banner-light.svg">
-      <img src=".github/assets/northmeadow-banner-light.svg" alt="Northmeadow — The company brain for AI agents. Secured." width="840">
+      <img src=".github/assets/northmeadow-banner-light.svg" alt="Northmeadow — Northmeadow is the agent brain and the knowledge base of the company: provider-independent, with human access, securely protected." width="840">
     </picture>
   </a>
 </p>
@@ -16,12 +16,12 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Alpha-B4EF4E?style=flat&amp;labelColor=120F1B" alt="Status: Alpha">
-  <a href="https://northmeadow.ai"><img src="https://img.shields.io/badge/Website-northmeadow.ai-3D6A07?style=flat&amp;labelColor=120F1B" alt="Website: northmeadow.ai"></a>
+  <img src="https://img.shields.io/badge/Status-Alpha-C6A25B?style=flat&amp;labelColor=120F1B" alt="Status: Alpha">
+  <a href="https://northmeadow.ai"><img src="https://img.shields.io/badge/Website-northmeadow.ai-8A6D2A?style=flat&amp;labelColor=120F1B" alt="Website: northmeadow.ai"></a>
   <img src="https://img.shields.io/badge/Hosting-EU-8A6D2A?style=flat&amp;labelColor=120F1B" alt="Hosting: EU">
 </p>
 
-## Three parts, unique only together
+## One place for what your agents and people know
 
 What your agents work out and what your people bring in lives in one place.
 Any agent, from any provider, reads and writes the same knowledge.
