@@ -47,6 +47,8 @@ Or type this line in a terminal (Linux, macOS, or WSL2 on Windows):
 curl -fsSL https://northmeadow.ai/install | bash
 ```
 
+Using the alpha? [Get one mail when the Beta starts.](mailto:hello@northmeadow.ai?subject=Beta%20list%20-%20README) Everyone on the list gets 15 minutes of personal setup help.
+
 Northmeadow is in alpha: unfinished test software, on a computer that only you use. Questions? See the [Help](https://northmeadow.ai/help/).
 
 The **Family Version is coming soon**: a shared, protected place for the family's knowledge.
