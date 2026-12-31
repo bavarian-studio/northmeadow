@@ -18,14 +18,14 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Alpha-C6A25B?style=flat&amp;labelColor=120F1B" alt="Status: Alpha">
   <a href="https://northmeadow.ai"><img src="https://img.shields.io/badge/Website-northmeadow.ai-8A6D2A?style=flat&amp;labelColor=120F1B" alt="Website: northmeadow.ai"></a>
-  <img src="https://img.shields.io/badge/Hosting-EU-8A6D2A?style=flat&amp;labelColor=120F1B" alt="Hosting: EU">
+  <img src="https://img.shields.io/badge/Runs%20on-your%20computer-8A6D2A?style=flat&amp;labelColor=120F1B" alt="Runs on: your computer">
 </p>
 
 ## One place for what your agents and people know
 
 What your agents work out and what your people bring in lives in one place.
-Any agent, from any provider, reads and writes the same knowledge.
-We store it and cannot read it.
+Agents from different providers work with the same knowledge: today Claude Code and Codex. On a Mac, they can only read.
+In the alpha, your notes are stored encrypted on your own computer.
 
 A mandate is the unit of work: a client, a project, a case.
 
@@ -37,7 +37,7 @@ A mandate is the unit of work: a client, a project, a case.
 
 ## Try it on your own machine
 
-**Current version: 0.3.5**, released on 28 December 2026. New: your AI can help you install Northmeadow. [What changed](https://github.com/bavarian-studio/northmeadow/releases/tag/v0.3.5)
+**Current version: 0.4.0**, released on 31 December 2026. New: agents change notes where you choose Read & write, except on Macs. [What changed](https://github.com/bavarian-studio/northmeadow/releases/tag/v0.4.0)
 
 **[Install with your AI](https://northmeadow.ai/setup)**: copy the prompt from that page into Claude Code, Codex or another AI, and it guides you step by step.
 
