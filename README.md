@@ -37,7 +37,7 @@ A mandate is the unit of work: a client, a project, a case.
 
 ## Try it on your own machine
 
-**Current version: 0.4.0**, released on 31 December 2026. New: agents change notes where you choose Read & write, except on Macs. [What changed](https://github.com/bavarian-studio/northmeadow/releases/tag/v0.4.0)
+**Current version: 0.4.1**, released on 1 January 2027. New: choose Read or Read & write when you allow an agent, pause agents, and see the PDFs of a mandate. [What changed](https://github.com/bavarian-studio/northmeadow/releases/tag/v0.4.1)
 
 **[Install with your AI](https://northmeadow.ai/setup)**: copy the prompt from that page into Claude Code, Codex or another AI, and it guides you step by step.
 
